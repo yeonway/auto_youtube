@@ -1,0 +1,14 @@
+google-api-python-client==2.149.0
+google-auth==2.35.0
+google-auth-oauthlib==1.2.1
+google-auth-httplib2==0.2.0
+youtube-transcript-api==0.6.2
+python-dotenv==1.0.1
+regex==2024.11.6
+numpy==2.1.3
+scikit-learn==1.5.2
+sentence-transformers==3.2.1
+nltk==3.9.1
+moviepy==1.0.3
+requests==2.32.3
+httplib2==0.22.0
